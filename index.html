@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Sur Studio | Diseño Web & Catálogos</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #7c4dff;
+      --secondary: #00e5ff;
+      --dark: #0f1020;
+      --dark-soft: #17182f;
+      --light: #ffffff;
+      --text-soft: #b8b9ff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1c1d3a, var(--dark));
+      color: var(--light);
+      overflow-x: hidden;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero-logo {
+      width: 500px;
+      margin-bottom: 40px;
+      animation: float 6s ease-in-out infinite;
+      filter:
+        drop-shadow(0 0 25px rgba(124,77,255,0.7))
+        drop-shadow(0 0 45px rgba(0,229,255,0.5));
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      max-width: 900px;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 720px;
+      font-size: 1.15rem;
+      color: var(--text-soft);
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+
+    .cta {
+      padding: 15px 38px;
+      border-radius: 40px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      color: #000;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 0 30px rgba(124,77,255,0.6);
+      transition: transform .3s, box-shadow .3s;
+    }
+
+    .cta:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 55px rgba(0,229,255,0.8);
+    }
+
+    /* ===== SECCIONES ===== */
+    section {
+      padding: 90px 8%;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2.4rem;
+      margin-bottom: 15px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--text-soft);
+      margin-bottom: 60px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 22px;
+      padding: 35px 30px;
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.08);
+      transition: transform .3s, box-shadow .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 35px rgba(124,77,255,0.4);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+    }
+
+    .card p {
+      font-size: .95rem;
+      color: var(--text-soft);
+      line-height: 1.6;
+    }
+
+    /* ===== PORTFOLIO ===== */
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .portfolio img {
+      width: 100%;
+      border-radius: 18px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.6);
+      transition: transform .3s;
+    }
+
+    .portfolio img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-soft);
+      font-size: .9rem;
+      background: #0b0c1a;
+    }
+
+    @media(max-width: 768px) {
+      .hero-logo {
+        width: 240px;
+      }
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <img src="assets/logo.png" alt="Pixel Sur Studio" class="hero-logo">
+
+    <h1>Diseñamos marcas, webs y catálogos con identidad propia</h1>
+
+    <p>
+      En Pixel Sur Studio trabajamos junto a cada cliente para transformar ideas en
+      experiencias digitales reales. Escuchamos, analizamos y diseñamos soluciones
+      visuales que conectan con las personas y potencian los negocios.
+    </p>
+
+    <a href="contacto.html" class="cta">Hablemos de tu proyecto</a>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section>
+    <h2>Servicios</h2>
+    <p class="subtitle">Diseño estratégico pensado para crecer</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Diseño Web</h3>
+        <p>Webs modernas, rápidas y adaptadas a cualquier dispositivo, enfocadas en transmitir profesionalismo y generar confianza.</p>
+      </div>
+
+      <div class="card">
+        <h3>Catálogos Digitales</h3>
+        <p>Catálogos visuales y claros que presentan productos y servicios de forma atractiva y ordenada.</p>
+      </div>
+
+      <div class="card">
+        <h3>Identidad Visual</h3>
+        <p>Creamos una imagen coherente y sólida para que tu marca se vea profesional en todos los canales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section>
+    <h2>Trabajos</h2>
+    <p class="subtitle">Ejemplos de webs y catálogos</p>
+
+    <div class="portfolio">
+      <img src="assets/ejemplo1.jpg" alt="Ejemplo web">
+      <img src="assets/ejemplo2.jpg" alt="Ejemplo catálogo">
+      <img src="assets/ejemplo3.jpg" alt="Ejemplo web">
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Pixel Sur Studio · Diseño Web & Catálogos Digitales
+  </footer>
+
+</body>
+</html>
+
+
+
+

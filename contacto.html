@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Pixel Sur Studio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #7c4dff;
+      --secondary: #00e5ff;
+      --dark: #0f1020;
+      --dark-soft: #17182f;
+      --light: #ffffff;
+      --text-soft: #b8b9ff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #1c1d3a, var(--dark));
+      color: var(--light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    /* LOGO */
+    img {
+      width: 300px;
+      margin-bottom: 35px;
+      animation: float 6s ease-in-out infinite;
+      filter:
+        drop-shadow(0 0 30px rgba(124,77,255,0.7))
+        drop-shadow(0 0 50px rgba(0,229,255,0.4));
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      margin-bottom: 15px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      color: var(--text-soft);
+      max-width: 620px;
+      margin-bottom: 60px;
+      line-height: 1.7;
+      font-size: 1.05rem;
+    }
+
+    /* CONTACT CARDS */
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 35px;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .card {
+      background: linear-gradient(
+        180deg,
+        rgba(255,255,255,0.06),
+        rgba(255,255,255,0.02)
+      );
+      border-radius: 26px;
+      padding: 45px 30px;
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(14px);
+
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+      transition: transform .35s ease, box-shadow .35s ease, border .35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      border: 1px solid rgba(124,77,255,0.6);
+      box-shadow:
+        0 0 25px rgba(124,77,255,0.35),
+        0 0 45px rgba(0,229,255,0.25);
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
+
+    .card a {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      letter-spacing: .3px;
+    }
+
+    /* BACK */
+    .back {
+      margin-top: 70px;
+      text-decoration: none;
+      color: var(--text-soft);
+      font-size: .9rem;
+      opacity: .7;
+      transition: opacity .3s;
+    }
+
+    .back:hover {
+      opacity: 1;
+    }
+
+    @media(max-width: 768px) {
+      img {
+        width: 220px;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <img src="assets/logo.png" alt="Pixel Sur Studio">
+
+  <h1>Contacto</h1>
+  <p>
+    Elegí el canal que prefieras para hablar con Pixel Sur Studio.
+    Te asesoramos, escuchamos tu idea y construimos una solución digital a medida.
+  </p>
+
+  <div class="links">
+    <div class="card">
+      <h3>WhatsApp</h3>
+      <a href="https://wa.me/542604102122" target="_blank">
+        +54 260 410 2122
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Email</h3>
+      <a href="mailto:studiopixelsur@gmail.com">
+        studiopixelsur@gmail.com
+      </a>
+    </div>
+
+    <div class="card">
+      <h3>Instagram</h3>
+      <a href="https://instagram.com/studiopixelsur" target="_blank">
+        @studiopixelsur
+      </a>
+    </div>
+  </div>
+
+  <a href="index.html" class="back">← Volver al inicio</a>
+
+</body>
+</html>
+

@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0e0e13;
+  color: #eaeaf0;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.logo {
+  height: 90px;
+}
+
+.nav a {
+  color: #cfcfd6;
+  margin-left: 30px;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.nav a:hover {
+  color: #6c63ff;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #cfcfd6;
+  margin-bottom: 40px;
+}
+
+.hero-logo {
+  width: 280px;      /* tamaño del logo */
+  margin-bottom: 40px;
+}
+
+.btn-primary {
+  padding: 15px 35px;
+  background: #6c63ff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: #5a52e0;
+}
+
+/* ABOUT */
+.about {
+  padding: 100px 20px;
+  background: #12121a;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #cfcfd6;
+  margin-bottom: 20px;
+}
+
+.about .intro {
+  color: #ffffff;
+  font-size: 1.2rem;
+}
+
+.highlight {
+  margin-top: 40px;
+  padding: 25px;
+  border-left: 4px solid #6c63ff;
+  background: rgba(108, 99, 255, 0.08);
+  font-size: 1.1rem;
+}
+
+/* SERVICES */
+.services {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 2.4rem;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #16161f;
+  padding: 35px;
+  border-radius: 20px;
+  width: 280px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+}
+
+.card p {
+  color: #cfcfd6;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 30px;
+  color: #888;
+  background: #0e0e13;
+}
